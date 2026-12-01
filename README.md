@@ -66,91 +66,143 @@ I believe in learning by building, solving problems through innovation and creat
 
 ## Featured Technology Projects
 
-I independently conceptualise, design and develop technology products, with a focus on solving practical business and operational challenges.
+I independently conceptualise, design and develop digital products and software platforms across artificial intelligence, e-commerce, streaming technology, logistics, fleet management and business automation.
 
 ### 1. NEXA – Independent AI Platform
 
 An independently developed AI platform designed to bring multiple intelligent capabilities into one unified workspace.
 
-**Development focus:**
-- AI-powered conversational workspace
-- Multi-provider AI architecture
-- Independent, locally powered image-generation infrastructure
-- AI-assisted coding and productivity
-- Document and data workflows
-- Finance, vision and web-related capabilities
-- Modular application architecture
+**Key functionality:**
+- AI-powered conversational workspace.
+- Multi-provider AI architecture.
+- Independent local image-generation infrastructure.
+- AI-assisted coding and productivity.
+- Document and data workflows.
+- Finance, vision, web and productivity capabilities.
+- Modular application architecture.
 
-**Technologies:** Next.js, React, TypeScript, Prisma, PostgreSQL and AI integration technologies.
+**Technologies:** Next.js, React, TypeScript, Prisma ORM, PostgreSQL and AI integration technologies.
+
+**Project focus:** AI application development, software architecture, local AI infrastructure and intelligent automation.
 
 ### 2. VukaStore – E-commerce & Merchant Platform
 
-An independently developed e-commerce platform designed to help merchants establish and manage their online businesses.
+An independently developed e-commerce platform designed to help merchants establish, manage and grow their online businesses.
 
-**Development focus:**
-- Merchant management
-- Online storefronts
-- Individual merchant shopping links
-- E-commerce infrastructure
-- Customer-facing shopping experiences
-- Subscription and payment integration development
-- Database-driven business management
+**Key functionality:**
+- Merchant management.
+- Individual online storefronts.
+- Customer-facing shopping experiences.
+- Shareable merchant shopping links.
+- E-commerce infrastructure.
+- Subscription and payment integration development.
+- Database-driven business management.
 
-**Technologies:** Next.js, React, TypeScript, Prisma, PostgreSQL and payment API integration.
+**Technologies:** Next.js, React, TypeScript, Prisma ORM, PostgreSQL and payment API integration.
 
-### 3. ShiftPoint – Driver Attendance & Operations Platform
+**Project focus:** E-commerce development, SaaS architecture, merchant technology and digital commerce.
+
+### 3. BlueStream – Streaming Platform
+
+An independently developed entertainment streaming platform inspired by services such as Netflix and Disney+.
+
+Designed to provide users with a modern digital entertainment experience through a centralised movies and television series platform.
+
+**Key functionality:**
+- Movie and television series catalogue.
+- Movie and episode browsing.
+- Video streaming and playback.
+- HLS video delivery integration.
+- User authentication.
+- Personal watchlists.
+- Downloads and discovery sections.
+- Watch-history management and playback progress.
+- Administrative and catalogue management.
+- Responsive streaming interface.
+
+**Technologies:** Next.js, React, TypeScript, Video.js, HLS, Cloudflare Stream and API integrations.
+
+**Project focus:** Streaming application development, video delivery infrastructure, media management, authentication and user experience engineering.
+
+### 4. ShiftPoint – Driver Attendance & Operations Platform
 
 A driver attendance and workforce management application designed around real-world delivery and logistics operations.
 
-**Development focus:**
-- Driver clock-in and clock-out workflows
-- Role-based access control
-- Driver and controller management
-- Administrative user management
-- Regional management
-- Attendance records and operational oversight
-- Database-backed application architecture
+**Key functionality:**
+- Driver clock-in and clock-out workflows.
+- Driver and controller management.
+- Role-based access control.
+- Administrative user management.
+- Regional management.
+- Attendance records and operational oversight.
+- Database-backed application architecture.
 
-**Technologies:** Next.js, React, TypeScript, Prisma, PostgreSQL and Neon.
+**Technologies:** Next.js, React, TypeScript, Prisma ORM, PostgreSQL and Neon.
 
-### 4. BlueSky Command – Operations Management Platform
+**Project focus:** Workforce management, logistics technology, database architecture and operational workflow automation.
+
+### 5. BlueSky Command – Operations Management Platform
 
 An operational management dashboard designed to provide visibility and control across business operations.
 
-**Development focus:**
-- Operations management dashboards
-- Driver and fleet visibility
-- Vehicle management
-- Workforce management
-- Client and operational structures
-- Operational performance monitoring
-- Centralised management interfaces
+**Key functionality:**
+- Centralised operations dashboard.
+- Driver and fleet visibility.
+- Vehicle management.
+- Workforce management.
+- Client and operational structures.
+- Operational performance monitoring.
+- Centralised management interfaces.
 
-### 5. LERTEC – Technology Company
+**Technologies:** Next.js, React, TypeScript, database technologies and modern web development tools.
+
+**Project focus:** Operations management systems, fleet technology, business intelligence and enterprise dashboard development.
+
+### 6. Driver-Check | BlueSky Despatch
+
+A driver identity verification and fleet despatch management platform designed to digitise driver verification workflows.
+
+**Key functionality:**
+- Barcode scanning and driver identification.
+- Driver verification and review workflows.
+- Secure staff authentication and role-based access.
+- Database-backed driver verification records.
+- Administrative dashboard and reporting.
+- Verification history and decision tracking.
+- Excel data export and operational reporting.
+- Responsive interface for desktop and mobile devices.
+
+**Technologies:** Next.js, React, TypeScript, Prisma ORM, PostgreSQL, Better Auth, ZXing and XLSX.
+
+**Project focus:** Full-stack development, barcode integration, authentication, database management, API development and operational workflow automation.
+
+### 7. QuoteFlow – Business Quotation & Invoicing Platform
+
+A business software product focused on simplifying quotations, invoicing and commercial administration.
+
+**Key functionality:**
+- Quotation management.
+- Invoice workflows.
+- Business administration.
+- Customer-facing business processes.
+- Subscription-based software model.
+
+**Technologies:** Next.js, React, TypeScript, database technologies and modern web development tools.
+
+**Project focus:** Business software development, financial administration and SaaS product development.
+
+### 8. LERTEC – Technology Company
 
 A technology venture established around developing and delivering innovative digital products and technology solutions.
 
 **Focus areas:**
-- Digital product development
-- Business technology solutions
-- Software innovation
-- Technology platforms
-- Scalable digital infrastructure
+- Digital product development.
+- Business technology solutions.
+- Software innovation.
+- Technology platforms.
+- Scalable digital infrastructure.
 
 **Tagline:** Powering what's next.
-
-### 6. QuoteFlow – Business Quotation & Invoicing Platform
-
-A business software product focused on simplifying quotations, invoicing and commercial administration.
-
-**Development focus:**
-- Quotation management
-- Invoice workflows
-- Business administration
-- Customer-facing business processes
-- Subscription-based software model
-
----
 
 ## Professional Experience
 
